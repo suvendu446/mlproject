@@ -2,4 +2,7 @@ pandas
 numpy
 seaborn
 matplotlib
--e .
+scikit_learn
+catboost
+xgboost
+#-e .
